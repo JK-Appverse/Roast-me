@@ -1,0 +1,113 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'PT Sans', sans-serif;
+  background-image: linear-gradient(to bottom, hsl(var(--background-hsl)), hsl(var(--background-secondary-hsl)));
+}
+
+@layer base {
+  :root {
+    --background-hsl: 265 55% 15%;
+    --background-secondary-hsl: 265 55% 10%;
+    --foreground-hsl: 0 0% 100%;
+
+    --card-hsl: 265 40% 25%;
+    --card-foreground-hsl: 0 0% 100%;
+
+    --popover-hsl: 265 40% 20%;
+    --popover-foreground-hsl: 0 0% 100%;
+
+    --primary-hsl: 35 100% 60%;
+    --primary-foreground-hsl: 265 55% 15%;
+    
+    --secondary-hsl: 265 40% 35%;
+    --secondary-foreground-hsl: 0 0% 100%;
+
+    --muted-hsl: 265 40% 20%;
+    --muted-foreground-hsl: 260 10% 75%;
+    
+    --accent-hsl: 265 40% 35%;
+    --accent-foreground-hsl: 0 0% 100%;
+    
+    --destructive-hsl: 0 72% 51%;
+    --destructive-foreground-hsl: 0 0% 100%;
+
+    --border-hsl: 265 40% 40%;
+    --input-hsl: 265 40% 20%;
+    --ring-hsl: 35 100% 70%;
+    
+    --radius: 1rem;
+
+    --chart-1: 35 100% 60%;
+    --chart-2: 265 80% 70%;
+    --chart-3: 197 37% 24%;
+    --chart-4: 43 74% 66%;
+    --chart-5: 27 87% 67%;
+
+    --background: hsl(var(--background-hsl));
+    --foreground: hsl(var(--foreground-hsl));
+    --card: hsl(var(--card-hsl));
+    --card-foreground: hsl(var(--card-foreground-hsl));
+    --popover: hsl(var(--popover-hsl));
+    --popover-foreground: hsl(var(--popover-foreground-hsl));
+    --primary: hsl(var(--primary-hsl));
+    --primary-foreground: hsl(var(--primary-foreground-hsl));
+    --secondary: hsl(var(--secondary-hsl));
+    --secondary-foreground: hsl(var(--secondary-foreground-hsl));
+    --muted: hsl(var(--muted-hsl));
+    --muted-foreground: hsl(var(--muted-foreground-hsl));
+    --accent: hsl(var(--accent-hsl));
+    --accent-foreground: hsl(var(--accent-foreground-hsl));
+    --destructive: hsl(var(--destructive-hsl));
+    --destructive-foreground: hsl(var(--destructive-foreground-hsl));
+    --border: hsl(var(--border-hsl));
+    --input: hsl(var(--input-hsl));
+    --ring: hsl(var(--ring-hsl));
+  }
+
+  .dark {
+    --background-hsl: 265 55% 15%;
+    --background-secondary-hsl: 265 55% 10%;
+    --foreground-hsl: 0 0% 100%;
+
+    --card-hsl: 265 40% 25%;
+    --card-foreground-hsl: 0 0% 100%;
+
+    --popover-hsl: 265 40% 20%;
+    --popover-foreground-hsl: 0 0% 100%;
+
+    --primary-hsl: 35 100% 60%;
+    --primary-foreground-hsl: 265 55% 15%;
+    
+    --secondary-hsl: 265 40% 35%;
+    --secondary-foreground-hsl: 0 0% 100%;
+
+    --muted-hsl: 265 40% 20%;
+    --muted-foreground-hsl: 260 10% 75%;
+    
+    --accent-hsl: 265 40% 35%;
+    --accent-foreground-hsl: 0 0% 100%;
+    
+    --destructive-hsl: 0 72% 51%;
+    --destructive-foreground-hsl: 0 0% 100%;
+
+    --border-hsl: 265 40% 40%;
+    --input-hsl: 265 40% 20%;
+    --ring-hsl: 35 100% 70%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    background-image: url('/bg-waves.svg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+  }
+}
